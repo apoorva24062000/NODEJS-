@@ -48,3 +48,12 @@ known as the JS runtime.
 
 High level Language - JS,JAVA ,C++
 Low level Language - Low-level code refers to programming languages or code that is closer to machine language and hardware. (Machine Language,Assembly Language)
+
+- You can now write and execute any code on REPL (Read-Evaluate-Print Loop)
+- In Node.js, the global object is known as global , which is equivalent to the window object in the browser
+- A global object is not a part of the V8 engine; instead, it’s a feature provided by Node.js
+
+Global this 
+- is always a global object, regardless of where it is accessed. It was introduced in ECMAScript 2020 to provide a standardized way to refer to the global object in any environment (browsers, Node.js, etc.).
+- In browsers, global is equivalent to window .
+- In Node.js, globalThis is equivalent to global .
